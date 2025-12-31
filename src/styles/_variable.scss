@@ -1,0 +1,22 @@
+$font-main: "Inter", system-ui, sans-serif;
+
+$primary: hsl(355, 70%, 61%);
+$primary-hover: hsla(355, 70%, 61%, 0.915);
+$disable: hsla(355, 70%, 61%, 0.696);
+
+
+$background: hsl(30 20% 96%);
+
+$sm: 650px;
+$lg: 1000px;
+
+@keyframes animate-slide-in-right {
+    0% {
+        opacity: 0;
+        transform: translateX(100%);
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(0px);
+    }
+}
